@@ -40,6 +40,7 @@ h2 { font-size:1.12rem; }
 @media (max-width:620px) {
   .node-label { font-size:16px; }
   .node-subtitle { font-size:12px; }
+  .svg-subtitle { font-size:14.5px; }
   .key { font-size:14px; }
 }
 </style>
@@ -59,7 +60,7 @@ h2 { font-size:1.12rem; }
         <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M1 1L6 4L1 7" fill="none" stroke="var(--dim)" stroke-width="1.1" stroke-linejoin="round"/></marker>
       </defs>
       <rect width="100%" height="100%" fill="url(#grid)"/>
-      <g aria-hidden="true"><text x="28" y="53" class="svg-title">Public Seed Network</text><text x="29" y="82" class="svg-subtitle">How seven creative tools can work together</text></g>
+      <g aria-hidden="true"><text x="28" y="53" class="svg-title">Public Seed Network</text><text x="29" y="82" class="svg-subtitle">Design your look. Find your voice. Use them everywhere.</text></g>
       <g id="edges" aria-hidden="true"></g>
       <g id="nodes"></g>
       <g id="legend" aria-hidden="true"></g>
@@ -75,30 +76,33 @@ h2 { font-size:1.12rem; }
 </main>
 <script>
 const repos = [
-  { id:'syn-themes', name:'Syn Themes', label:'Editor colors', tone:'violet', wide:[142,175], small:[116,167], glyph:'M6 8h12v8H6z M9 12l2 2 4-4', about:'Six color themes for VS Code and Cursor.' },
-  { id:'theme-designer', name:'Theme Designer', label:'Brand palette JSON', tone:'violet', wide:[415,164], small:[322,167], glyph:'M6 12a6 6 0 1 1 12 0c0 2-1 3-3 3h-1l-1 3h-3l1-4 M9 11h.1 M12 8h.1 M15 10h.1', about:'Compare light and dark brand palettes and download JSON.' },
-  { id:'pdf-designer', name:'PDF Designer', label:'Documents and PDFs', tone:'teal', wide:[780,163], small:[322,326], glyph:'M8 5h6l3 3v11H8z M14 5v4h3 M10 13h5 M10 16h4', about:'Preview documents and export light and dark PDFs locally.' },
-  { id:'voice-seed', name:'Voice Seed', label:'Writing registers', tone:'rose', wide:[142,399], small:[116,326], glyph:'M6 10h2l2-4 3 12 2-8 2 2h2', about:'Keep résumé, social, and agent writing voices distinct.' },
-  { id:'dashboard', name:'Dashboard', label:'Workspace views', tone:'teal', wide:[557,290], small:[322,482], glyph:'M6 7h12v10H6z M10 7v10 M6 10h12', about:'Build a local workspace view from profile-driven dashboard templates.' },
-  { id:'agency', name:'Agency', label:'Roles and workflows', tone:'blue', wide:[455,414], small:[116,482], glyph:'M12 7v4 M7 16v-5h10v5 M10 5h4v3h-4z M5 16h4v3H5z M15 16h4v3h-4z', about:'Organize an agent project around roles, reviews, and handoffs.' },
-  { id:'bot-seed', name:'Bot Seed', label:'Discord starter', tone:'blue', wide:[805,397], small:[220,632], glyph:'M7 9h10v8H7z M12 9V6 M10 12h.1 M14 12h.1 M10 15h4', about:'Start a Discord bot with slash commands and configurable branding.' }
+  { id:'syn-themes', name:'Syn Themes', label:'Color your editor', tone:'violet', wide:[142,165], small:[116,167], glyph:'M6 8h12v8H6z M9 12l2 2 4-4', about:'Six color themes for VS Code and Cursor.' },
+  { id:'theme-designer', name:'Theme Designer', label:'Design your theme', tone:'violet', wide:[455,185], small:[322,167], glyph:'M6 12a6 6 0 1 1 12 0c0 2-1 3-3 3h-1l-1 3h-3l1-4 M9 11h.1 M12 8h.1 M15 10h.1', about:'Design light and dark themes for your brand or website, check that they are readable, and copy them into your project.' },
+  { id:'pdf-designer', name:'PDF Designer', label:'Print your brand', tone:'teal', wide:[845,150], small:[322,326], glyph:'M8 5h6l3 3v11H8z M14 5v4h3 M10 13h5 M10 16h4', about:'Make résumés, documents and collages in your brand colors, and export them as PDFs on your own computer.' },
+  { id:'voice-seed', name:'Voice Seed', label:'Find your voice', tone:'rose', wide:[142,390], small:[116,326], glyph:'M6 10h2l2-4 3 12 2-8 2 2h2', about:'Design how your brand, characters and posts sound in writing. Its spoken voice guide suggests audio voice tools.' },
+  { id:'dashboard', name:'Dashboard', label:'See your data', tone:'teal', wide:[845,275], small:[322,482], glyph:'M6 7h12v10H6z M10 7v10 M6 10h12', about:'Turn your own data into a private dashboard for SEO, finances, health or pets.' },
+  { id:'agency', name:'Agency', label:'Build your team', tone:'blue', wide:[455,400], small:[116,482], glyph:'M12 7v4 M7 16v-5h10v5 M10 5h4v3h-4z M5 16h4v3H5z M15 16h4v3h-4z', about:'Set up a team of AI agents with clear roles, reviews and handoffs.' },
+  { id:'bot-seed', name:'Bot Seed', label:'Greet your server', tone:'blue', wide:[845,400], small:[220,632], glyph:'M7 9h10v8H7z M12 9V6 M10 12h.1 M14 12h.1 M10 15h4', about:'Start a Discord bot that welcomes new members in your own colors and words.' }
 ];
 
 const relations = [
-  ['syn-themes','theme-designer','Editor colors inspire brand palettes'],
-  ['syn-themes','pdf-designer','Editor colors inspire document palettes'],
-  ['theme-designer','pdf-designer','Download light and dark brand JSON'],
-  ['theme-designer','dashboard','Carry brand colors into CSS tokens'],
-  ['theme-designer','bot-seed','Choose a Discord embed accent'],
-  ['voice-seed','pdf-designer','Use a writing register for document copy'],
-  ['voice-seed','agency','Use voice guidance in drafting roles'],
-  ['dashboard','agency','Use a dashboard as an optional workspace landing page'],
-  ['agency','bot-seed','Reuse review and operator workflow patterns']
+  ['syn-themes','theme-designer','Start a brand theme from an editor palette'],
+  ['syn-themes','pdf-designer','Use the same palettes for documents'],
+  ['theme-designer','pdf-designer','Use your palette file for documents'],
+  ['theme-designer','dashboard','Use your colors as a dashboard theme'],
+  ['theme-designer','bot-seed','Use your accent color in Discord messages'],
+  ['voice-seed','pdf-designer','Write résumés and letters in the right voice'],
+  ['voice-seed','agency','Give each agent its own way of speaking'],
+  ['voice-seed','bot-seed','Write a greeting that sounds like your community'],
+  ['dashboard','agency','Keep a dashboard beside your agent workspace'],
+  ['agency','bot-seed','Bring agent characters into Discord']
 ];
 const wideRoutes = {
-  'syn-themes:pdf-designer':'M242 155 C353 102 683 88 780 123',
-  'theme-designer:bot-seed':'M514 180 C668 205 718 301 795 357',
-  'voice-seed:pdf-designer':'M241 387 C418 391 520 193 672 179'
+  'syn-themes:pdf-designer':'M241 150 C370 92 620 92 738 138',
+  'theme-designer:bot-seed':'M554 200 C650 215 640 385 738 392',
+  'voice-seed:bot-seed':'M241 405 C350 472 630 472 738 410',
+  'dashboard:agency':'M746 292 C655 298 665 378 563 382',
+  'voice-seed:pdf-designer':'M241 376 C430 350 610 285 738 166'
 };
 
 const byId = Object.fromEntries(repos.map(repo => [repo.id,repo]));

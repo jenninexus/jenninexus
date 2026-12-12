@@ -29,12 +29,20 @@ Co-founder at [Monofinity Studio](https://github.com/monofinitystudio), you can 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/seed-network/network-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/seed-network/network-light.png">
-  <img alt="Seven public seed repos connected by palette sharing, writing guidance, and workflow ideas" src="docs/seed-network/network-light.png">
+  <img alt="Seven public seed repos: Theme Designer feeds PDF Designer, Dashboard and Bot Seed; Voice Seed feeds PDF Designer and Agency; Agency feeds Bot Seed" src="docs/seed-network/network-light.png">
 </picture>
 
-[Syn Themes](https://github.com/jenninexus/syn-themes) · [Theme Designer](https://github.com/jenninexus/theme-designer) · [PDF Designer](https://github.com/jenninexus/pdf-designer) · [Voice Seed](https://github.com/jenninexus/voice-seed) · [Dashboard](https://github.com/jenninexus/dashboard) · [Agency](https://github.com/jenninexus/agency) · [Bot Seed](https://github.com/jenninexus/bot-seed)
+| Seed | What it is for | How it connects |
+| --- | --- | --- |
+| [Theme Designer](https://github.com/jenninexus/theme-designer) | Design light and dark themes for your brand or website | Your palette goes to PDF Designer, Dashboard and Bot Seed |
+| [PDF Designer](https://github.com/jenninexus/pdf-designer) | Turn your brand palette into résumés, documents and PDFs | Uses palettes from Theme Designer |
+| [Voice Seed](https://github.com/jenninexus/voice-seed) | Design your narrative voice, with suggestions for audio voice tools | Your writing voice goes to Agency, Bot Seed and PDF Designer |
+| [Syn Themes](https://github.com/jenninexus/syn-themes) | Color your code editor | Palettes to start a brand from |
+| [Dashboard](https://github.com/jenninexus/dashboard) | See your own data in a private dashboard | Uses themes from Theme Designer |
+| [Agency](https://github.com/jenninexus/agency) | Build a team of AI agents with clear roles | Uses voices from Voice Seed |
+| [Bot Seed](https://github.com/jenninexus/bot-seed) | Welcome people to your Discord server | Uses your colors, words and characters |
 
-[How the tools fit together](docs/seed-network/)
+Start with any one. They all work on their own. [How the tools fit together](docs/seed-network/)
 
 </div>
 
