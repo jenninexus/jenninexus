@@ -76,13 +76,13 @@ h2 { font-size:1.12rem; }
 </main>
 <script>
 const repos = [
-  { id:'syn-themes', name:'Syn Themes', label:'Color your editor', tone:'violet', wide:[142,165], small:[116,167], glyph:'M6 8h12v8H6z M9 12l2 2 4-4', about:'Six color themes for VS Code and Cursor.' },
-  { id:'theme-designer', name:'Theme Designer', label:'Design your theme', tone:'violet', wide:[455,185], small:[322,167], glyph:'M6 12a6 6 0 1 1 12 0c0 2-1 3-3 3h-1l-1 3h-3l1-4 M9 11h.1 M12 8h.1 M15 10h.1', about:'Design light and dark themes for your brand or website, check that they are readable, and copy them into your project.' },
-  { id:'pdf-designer', name:'PDF Designer', label:'Print your brand', tone:'teal', wide:[845,150], small:[322,326], glyph:'M8 5h6l3 3v11H8z M14 5v4h3 M10 13h5 M10 16h4', about:'Make résumés, documents and collages in your brand colors, and export them as PDFs on your own computer. Also on the Microsoft Store.' },
-  { id:'voice-seed', name:'Voice Seed', label:'Find your voice', tone:'rose', wide:[142,390], small:[116,326], glyph:'M6 10h2l2-4 3 12 2-8 2 2h2', about:'Design how your brand, characters and posts sound in writing. Its spoken voice guide suggests audio voice tools.' },
-  { id:'dashboard', name:'Dashboard', label:'See your data', tone:'teal', wide:[845,275], small:[322,482], glyph:'M6 7h12v10H6z M10 7v10 M6 10h12', about:'Turn your own data into a private dashboard for SEO, finances, health or pets.' },
-  { id:'agency', name:'Agency', label:'Build your team', tone:'blue', wide:[455,400], small:[116,482], glyph:'M12 7v4 M7 16v-5h10v5 M10 5h4v3h-4z M5 16h4v3H5z M15 16h4v3h-4z', about:'Set up a team of AI agents with clear roles, reviews and handoffs.' },
-  { id:'bot-seed', name:'Bot Seed', label:'Greet your server', tone:'blue', wide:[845,400], small:[220,632], glyph:'M7 9h10v8H7z M12 9V6 M10 12h.1 M14 12h.1 M10 15h4', about:'Start a Discord bot that welcomes new members in your own colors and words.' }
+  { id:'syn-themes', name:'Syn Themes', label:'Color your editor', tone:'violet', wide:[150,155], small:[116,167], glyph:'M6 8h12v8H6z M9 12l2 2 4-4', about:'Six color themes for VS Code and Cursor.' },
+  { id:'theme-designer', name:'Theme Designer', label:'Design your theme', tone:'violet', wide:[500,155], small:[322,167], glyph:'M6 12a6 6 0 1 1 12 0c0 2-1 3-3 3h-1l-1 3h-3l1-4 M9 11h.1 M12 8h.1 M15 10h.1', about:'Design light and dark themes for your brand or website, check that they are readable, and copy them into your project.' },
+  { id:'pdf-designer', name:'PDF Designer', label:'Print your brand', tone:'teal', wide:[850,155], small:[322,326], glyph:'M8 5h6l3 3v11H8z M14 5v4h3 M10 13h5 M10 16h4', about:'Make résumés, documents and collages in your brand colors, and export them as PDFs on your own computer. Also on the Microsoft Store.' },
+  { id:'voice-seed', name:'Voice Seed', label:'Find your voice', tone:'rose', wide:[150,405], small:[116,326], glyph:'M6 10h2l2-4 3 12 2-8 2 2h2', about:'Design how your brand, characters and posts sound in writing. Its spoken voice guide suggests audio voice tools.' },
+  { id:'dashboard', name:'Dashboard', label:'See your data', tone:'teal', wide:[850,280], small:[322,482], glyph:'M6 7h12v10H6z M10 7v10 M6 10h12', about:'Turn your own data into a private dashboard for SEO, finances, health or pets.' },
+  { id:'agency', name:'Agency', label:'Build your team', tone:'blue', wide:[500,405], small:[116,482], glyph:'M12 7v4 M7 16v-5h10v5 M10 5h4v3h-4z M5 16h4v3H5z M15 16h4v3h-4z', about:'Set up a team of AI agents with clear roles, reviews and handoffs.' },
+  { id:'bot-seed', name:'Bot Seed', label:'Greet your server', tone:'blue', wide:[850,405], small:[220,632], glyph:'M7 9h10v8H7z M12 9V6 M10 12h.1 M14 12h.1 M10 15h4', about:'Start a Discord bot that welcomes new members in your own colors and words.' }
 ];
 
 const relations = [
@@ -99,11 +99,11 @@ const relations = [
   ['agency','bot-seed','Bring agent characters into Discord']
 ];
 const wideRoutes = {
-  'syn-themes:pdf-designer':'M241 150 C370 92 620 92 738 138',
-  'theme-designer:bot-seed':'M554 200 C650 215 640 385 738 392',
-  'voice-seed:bot-seed':'M241 405 C350 472 630 472 738 410',
-  'dashboard:agency':'M746 292 C655 298 665 378 563 382',
-  'voice-seed:pdf-designer':'M241 376 C430 350 610 285 738 166'
+  'syn-themes:pdf-designer':'M249 140 C395 82 605 82 743 140',
+  'theme-designer:bot-seed':'M599 170 C695 190 660 390 743 398',
+  'voice-seed:bot-seed':'M249 420 C395 478 605 478 743 420',
+  'dashboard:agency':'M751 294 C665 302 685 384 607 390',
+  'voice-seed:pdf-designer':'M249 390 C445 360 620 275 743 170'
 };
 
 const byId = Object.fromEntries(repos.map(repo => [repo.id,repo]));
