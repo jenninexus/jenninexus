@@ -29,7 +29,7 @@ Co-founder at [Monofinity Studio](https://github.com/monofinitystudio), you can 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/seed-network/network-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/seed-network/network-light.png">
-  <img alt="Seven public seed repos: Theme Designer feeds PDF Designer, Dashboard and Bot Seed; Voice Seed feeds PDF Designer and Agency; Agency feeds Bot Seed" src="docs/seed-network/network-light.png">
+  <img alt="Seven public seed repos: Theme Designer feeds PDF Designer, Dashboard, Agency and Bot Seed; Voice Seed feeds PDF Designer, Agency and Bot Seed; Agency feeds Bot Seed" src="docs/seed-network/network-light.png">
 </picture>
 
 | Seed | What it is for | How it connects |
@@ -93,9 +93,9 @@ Start with any one — standalone by default. Plug together via JSON, CSS tokens
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-00C896?style=flat-square)
-![Agents](https://img.shields.io/badge/Agents-workflows-39ff8c?style=flat-square)
-![Dashboards](https://img.shields.io/badge/Dashboards-local--first-00e5ff?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-176079?style=flat-square)
+![Agents](https://img.shields.io/badge/Agents-workflows-216b4d?style=flat-square)
+![Dashboards](https://img.shields.io/badge/Dashboards-local--first-205697?style=flat-square)
 
 </td>
   </tr>
@@ -172,8 +172,8 @@ Start with any one — standalone by default. Plug together via JSON, CSS tokens
 
 If my work helps or inspires you:
 
-[Links](https://jenninexus.com/links) · [Sponsor](https://github.com/sponsors/jenninexus) · [Patreon](https://www.patreon.com/c/JenniNexus) · [Paypal](https://paypal.me/jenninexus)
+[Links](https://jenninexus.com/links) · [Sponsor](https://github.com/sponsors/jenninexus) · [Patreon](https://www.patreon.com/c/JenniNexus) · [PayPal](https://paypal.me/jenninexus)
 
-Published by [Jenni](https://github.com/jenninexus) at [Monofinity Studio](https://github.com/monofinitystudio).
+Made with 💚 by [Jenni](https://github.com/jenninexus) at [Monofinity Studio](https://github.com/monofinitystudio)
 
 </div>
