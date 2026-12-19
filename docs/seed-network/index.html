@@ -78,7 +78,7 @@ h2 { font-size:1.12rem; }
 const repos = [
   { id:'syn-themes', name:'Syn Themes', label:'Color your editor', tone:'violet', wide:[142,165], small:[116,167], glyph:'M6 8h12v8H6z M9 12l2 2 4-4', about:'Six color themes for VS Code and Cursor.' },
   { id:'theme-designer', name:'Theme Designer', label:'Design your theme', tone:'violet', wide:[455,185], small:[322,167], glyph:'M6 12a6 6 0 1 1 12 0c0 2-1 3-3 3h-1l-1 3h-3l1-4 M9 11h.1 M12 8h.1 M15 10h.1', about:'Design light and dark themes for your brand or website, check that they are readable, and copy them into your project.' },
-  { id:'pdf-designer', name:'PDF Designer', label:'Print your brand', tone:'teal', wide:[845,150], small:[322,326], glyph:'M8 5h6l3 3v11H8z M14 5v4h3 M10 13h5 M10 16h4', about:'Make résumés, documents and collages in your brand colors, and export them as PDFs on your own computer.' },
+  { id:'pdf-designer', name:'PDF Designer', label:'Print your brand', tone:'teal', wide:[845,150], small:[322,326], glyph:'M8 5h6l3 3v11H8z M14 5v4h3 M10 13h5 M10 16h4', about:'Make résumés, documents and collages in your brand colors, and export them as PDFs on your own computer. Also on the Microsoft Store.' },
   { id:'voice-seed', name:'Voice Seed', label:'Find your voice', tone:'rose', wide:[142,390], small:[116,326], glyph:'M6 10h2l2-4 3 12 2-8 2 2h2', about:'Design how your brand, characters and posts sound in writing. Its spoken voice guide suggests audio voice tools.' },
   { id:'dashboard', name:'Dashboard', label:'See your data', tone:'teal', wide:[845,275], small:[322,482], glyph:'M6 7h12v10H6z M10 7v10 M6 10h12', about:'Turn your own data into a private dashboard for SEO, finances, health or pets.' },
   { id:'agency', name:'Agency', label:'Build your team', tone:'blue', wide:[455,400], small:[116,482], glyph:'M12 7v4 M7 16v-5h10v5 M10 5h4v3h-4z M5 16h4v3H5z M15 16h4v3h-4z', about:'Set up a team of AI agents with clear roles, reviews and handoffs.' },
@@ -90,6 +90,7 @@ const relations = [
   ['syn-themes','pdf-designer','Use the same palettes for documents'],
   ['theme-designer','pdf-designer','Use your palette file for documents'],
   ['theme-designer','dashboard','Use your colors as a dashboard theme'],
+  ['theme-designer','agency','Copy accent hex into desk art and themes'],
   ['theme-designer','bot-seed','Use your accent color in Discord messages'],
   ['voice-seed','pdf-designer','Write résumés and letters in the right voice'],
   ['voice-seed','agency','Give each agent its own way of speaking'],
